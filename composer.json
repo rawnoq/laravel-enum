@@ -1,0 +1,59 @@
+{
+    "name": "rawnoq/laravel-enum",
+    "description": "A comprehensive Laravel package for working with PHP Enums, providing casting, validation, translation, query scopes, and more",
+    "type": "library",
+    "license": "MIT",
+    "version": "1.0.0",
+    "keywords": [
+        "laravel",
+        "enum",
+        "php8.2",
+        "validation",
+        "casting",
+        "translation",
+        "query-scopes",
+        "eloquent",
+        "backed-enum"
+    ],
+    "authors": [
+        {
+            "name": "Rawnoq",
+            "email": "info@rawnoq.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0",
+        "illuminate/validation": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0|^11.0",
+        "phpunit/phpunit": "^11.0",
+        "laravel/pint": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Rawnoq\\Enum\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Rawnoq\\Enum\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Rawnoq\\Enum\\EnumServiceProvider"
+            ]
+        }
+    },
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true,
+        "preferred-install": "dist",
+        "optimize-autoloader": true
+    }
+}
+
